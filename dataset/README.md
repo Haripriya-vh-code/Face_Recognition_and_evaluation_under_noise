@@ -113,15 +113,6 @@ Although widely used in research, the dataset has several limitations:
 
 These limitations make it ideal for benchmarking classical methods but less suitable for training modern deep learning models.
 
----
-
-## Citation
-
-AT&T Laboratories Cambridge.
-
-**The Database of Faces (formerly ORL Face Database).**
-
-Available for research and educational purposes.
 
 ---
 
